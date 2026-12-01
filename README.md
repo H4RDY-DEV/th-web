@@ -1,0 +1,2 @@
+# TH Digital portfolio
+Static website, no dependencies or build step. Open index.html locally or import this folder into Vercel using the Other framework preset, no build command, output directory `.`. Project cards are original stylized concept previews, not screenshots. TH Technical link is supplied as-is and was unavailable during review. Contact form uses mailto, not a backend; verify the recipient before publishing. Services are proposed marketing copy; verify before launch. No browser/device testing performed.
